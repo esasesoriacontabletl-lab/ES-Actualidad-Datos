@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-11-28T14:48:39.629245-05:00",
+  "ultima_actualizacion": "2026-11-29T15:15:55.000837-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "28/11/2026",
+      "titulo": "Le informamos que el domingo 29 de noviembre, desde las 10:00 hrs. hasta las 21:00 hrs., se realizarán trabajos de mantenimiento, por este motivo, los siguientes servicios podrían presentar intermitencias: ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "27/11/2026",
       "titulo": "Le informamos que, debido a las intensas lluvias y a las afectaciones ocasionadas por el fen�meno El Ni�o en la regi�n Piura , los Centros de Servicios al Contribuyente de esta regi�n no brindar�n atenci�n presencial hoy, viernes 27 de noviembre ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "02/09/2026",
       "titulo": "Le informamos que desde las 23:00 horas del jueves 3 de setiembre hasta las 05:30 horas del viernes 4 de setiembre se tiene previsto realizar trabajos de mantenimiento en la plataforma inform�tica de la SUNAT. ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "02/09/2026",
-      "titulo": "Le informamos que en estos momentos estamos presentando intermitencia en los siguientes servicios: Mesa de Partes Virtual - MPV - Actas electr�nicas - SIGERI ... + Agosto",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
