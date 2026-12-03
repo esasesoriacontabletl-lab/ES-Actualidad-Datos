@@ -1,10 +1,19 @@
 {
-  "ultima_actualizacion": "2026-12-02T05:33:33.122540-05:00",
+  "ultima_actualizacion": "2026-12-03T09:51:51.348987-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
     {
-      "fecha": "01/12/2026",
-      "titulo": "Le informamos que desde las 23:00 horas del martes 01 de diciembre hasta las 02:00 horas del mi�rcoles 02 de diciembre se realizar�n trabajos de mantenimiento, por este motivo, los siguientes servicios podr�an presentar intermitencias: ... +",
+      "fecha": "02/12/2026",
+      "titulo": "Le informamos que desde las 08:00 y hasta las 11:30 horas del domingo 06 de diciembre se realizar�n trabajos de mantenimiento en la plataforma inform�tica de la SUNAT, debido a ello no estar�n disponibles los siguientes servicios: ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
+    {
+      "fecha": "02/12/2026",
+      "titulo": "Le informamos que desde las 20:00 horas del s�bado 05 de diciembre hasta las 06:00 horas del domingo 06 de diciembre se tiene previsto realizar trabajos de mantenimiento en la plataforma inform�tica de la SUNAT. Durante dicho periodo no estar�n disponibles las siguientes aplicaciones: ... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
@@ -13,7 +22,7 @@
     },
     {
       "fecha": "01/12/2026",
-      "titulo": "Le informamos que en estos momentos estamos presentando intermitencia en el servicio de Comprobantes de Pagos � CPE ... + Noviembre",
+      "titulo": "Le informamos que desde las 23:00 horas del martes 01 de diciembre hasta las 02:00 horas del mi�rcoles 02 de diciembre se realizar�n trabajos de mantenimiento, por este motivo, los siguientes servicios podr�an presentar intermitencias: ... + Noviembre",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
@@ -167,15 +176,6 @@
     {
       "fecha": "21/09/2026",
       "titulo": "La SUNAT viene realizando las acciones necesarias para facilitar el cumplimiento de las obligaciones tributarias de los contribuyentes cuyos domicilios fiscales se encuentran ubicados en las zonas declaradas en emergencia por impacto de da�os por desastres naturales ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "14/09/2026",
-      "titulo": "Le informamos que el 31 de agosto de 2026 culmin� la discrecionalidad para la emisi�n de la GRE - Remitente. Desde el 1 de setiembre de 2026, deber� emitir la GRE de acuerdo con la normativa vigente. ... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
