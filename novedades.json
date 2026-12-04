@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-03T09:51:51.348987-05:00",
+  "ultima_actualizacion": "2026-12-04T15:36:05.257977-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "03/12/2026",
+      "titulo": "Le informamos que se vienen presentando inconvenientes t�cnicos con los servicios de la App Personas , para inscripci�n en el RUC y generaci�n de Clave SOL . ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "02/12/2026",
       "titulo": "Le informamos que desde las 08:00 y hasta las 11:30 horas del domingo 06 de diciembre se realizar�n trabajos de mantenimiento en la plataforma inform�tica de la SUNAT, debido a ello no estar�n disponibles los siguientes servicios: ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "22/09/2026",
       "titulo": "SUNAT implementa el Modelo de integridad para generar confianza ciudadana... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "21/09/2026",
-      "titulo": "La SUNAT viene realizando las acciones necesarias para facilitar el cumplimiento de las obligaciones tributarias de los contribuyentes cuyos domicilios fiscales se encuentran ubicados en las zonas declaradas en emergencia por impacto de da�os por desastres naturales ... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
