@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-06T15:13:08.702847-05:00",
+  "ultima_actualizacion": "2026-12-07T20:42:52.513305-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "07/12/2026",
+      "titulo": "Le informamos que en estos momentos estamos presentando problemas con los servicios de SUNAT ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "03/12/2026",
       "titulo": "Le informamos que se vienen presentando inconvenientes t�cnicos con los servicios de la App Personas , para inscripci�n en el RUC y generaci�n de Clave SOL . ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "25/09/2026",
       "titulo": "Si su domicilio fiscal se encuentra ubicado en una zona declarada en emergencia por impacto de da�os por desastres naturales, puede consultar en su Cronograma de Obligaciones Mensuales Personalizado las nuevas fechas de vencimiento (*) ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "22/09/2026",
-      "titulo": "SUNAT implementa el Modelo de integridad para generar confianza ciudadana... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
