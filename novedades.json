@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-09T21:44:42.670906-05:00",
+  "ultima_actualizacion": "2026-12-11T00:39:21.794798-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "10/12/2026",
+      "titulo": "Informamos a nuestros usuarios que, debido a situaciones que afectan el desplazamiento en la zona, el Centro de Servicios de Huamachuco no est� brindando atenci�n presencial hoy, jueves, 10 de diciembre ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "07/12/2026",
       "titulo": "Le informamos que en estos momentos estamos presentando problemas con los servicios de SUNAT ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "25/09/2026",
       "titulo": "Le informamos que desde las 21:00 horas del s�bado 26 de setiembre hasta las 03:30 horas del domingo 27 de setiembre se tiene previsto realizar trabajos de mantenimiento en la plataforma inform�tica de la SUNAT.... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "25/09/2026",
-      "titulo": "Si su domicilio fiscal se encuentra ubicado en una zona declarada en emergencia por impacto de da�os por desastres naturales, puede consultar en su Cronograma de Obligaciones Mensuales Personalizado las nuevas fechas de vencimiento (*) ... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
