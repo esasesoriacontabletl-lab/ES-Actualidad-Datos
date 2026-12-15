@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-13T22:35:56.310422-05:00",
+  "ultima_actualizacion": "2026-12-15T04:53:59.562984-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "14/12/2026",
+      "titulo": "SUNAT fortalece la integridad institucional a trav�s de las acciones desarrolladas durante el a�o 2026 ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "11/12/2026",
       "titulo": "Le informamos que, debido a las intensas lluvias y a las afectaciones ocasionadas por el fen�meno El Ni�o en la regi�n Piura , los Centros de Servicios al Contribuyente de esta regi�n no brindar�n atenci�n presencial hoy, viernes 11 de diciembre ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "14/10/2026",
       "titulo": "Le informamos que en estos momentos estamos presentando intermitencia en el servicio Sistema Integrado de Registros Electr�nicos - SIRE ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "07/10/2026",
-      "titulo": "La SUNAT viene realizando las acciones necesarias para facilitar el cumplimiento de las obligaciones tributarias de los contribuyentes cuyos domicilios fiscales se encuentran ubicados en las zonas declaradas en emergencia por impacto de da�os por desastres naturales ... + Setiembre",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
