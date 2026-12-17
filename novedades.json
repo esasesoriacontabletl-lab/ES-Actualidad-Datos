@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-16T15:56:01.500317-05:00",
+  "ultima_actualizacion": "2026-12-17T12:49:59.406179-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "17/12/2026",
+      "titulo": "Ante la suspensi�n temporal de la plataforma pagalo.pe, anunciada por el Banco de la Naci�n, ponemos a disposici�n de contribuyentes y usuarios de comercio exterior los medios de pago que se mantienen activos :... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "14/12/2026",
       "titulo": "SUNAT fortalece la integridad institucional a trav�s de las acciones desarrolladas durante el a�o 2026 ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "20/10/2026",
       "titulo": "SUNAT fortalece la integridad institucional con la actualizaci�n de su Pol�tica Antisoborno ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "14/10/2026",
-      "titulo": "Le informamos que en estos momentos estamos presentando intermitencia en el servicio Sistema Integrado de Registros Electr�nicos - SIRE ... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
