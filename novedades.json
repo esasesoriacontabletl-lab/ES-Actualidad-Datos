@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-22T14:00:16.645523-05:00",
+  "ultima_actualizacion": "2026-12-23T13:52:37.730591-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "23/12/2026",
+      "titulo": "Le informamos que el portal del Sistema IR-AEOI estar� fuera de servicio desde las 16:00 horas del 23 de diciembre de 2026 hasta las 09:00 horas del 15 de enero de 2027, debido a trabajos de actualizaci�n para cumplir con los requerimientos t�cnicos de la OCDE.... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "17/12/2026",
       "titulo": "Las personas jur�dicas (empresas) que declararon ingresos netos de hasta 10 UIT por el a�o 2024 deben presentar la Declaraci�n del Beneficiario Final, mediante el Formulario Virtual N� 3800, en el periodo de noviembre 2026, seg�n lo siguiente:... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "02/11/2026",
       "titulo": "El RENIEC ha comunicado la suspensi�n temporal e integral de sus servicios, lo que viene afectando las siguientes aplicaciones:... + Octubre",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "28/10/2026",
-      "titulo": "Le informamos que el jueves 29 de octubre, entre las 00:00 y las 02:00 horas , se realizar�n trabajos de mantenimiento en la plataforma inform�tica de la SUNAT. Por este motivo, los siguientes servicios no estar�n disponibles:... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
