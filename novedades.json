@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-23T13:52:37.730591-05:00",
+  "ultima_actualizacion": "2026-12-24T13:33:49.156428-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "23/12/2026",
+      "titulo": "Le informamos que, debido a las intensas lluvias y a las afectaciones ocasionadas por el fenómeno El Niño en la región Piura, los Centros de Servicios al Contribuyente de esta región no brindarán atención presencial hoy, miércoles 23 de diciembre. ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "23/12/2026",
       "titulo": "Le informamos que el portal del Sistema IR-AEOI estar� fuera de servicio desde las 16:00 horas del 23 de diciembre de 2026 hasta las 09:00 horas del 15 de enero de 2027, debido a trabajos de actualizaci�n para cumplir con los requerimientos t�cnicos de la OCDE.... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "04/11/2026",
       "titulo": "El viernes 13/11/2026 a las 22:00 horas se actualizar� el certificado digital de los Servicios Web de la SUNAT , utilizado a trav�s de los siguientes dominios:... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "02/11/2026",
-      "titulo": "El RENIEC ha comunicado la suspensi�n temporal e integral de sus servicios, lo que viene afectando las siguientes aplicaciones:... + Octubre",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
