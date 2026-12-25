@@ -1,7 +1,16 @@
 {
-  "ultima_actualizacion": "2026-12-24T13:33:49.156428-05:00",
+  "ultima_actualizacion": "2026-12-25T13:34:46.683318-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "24/12/2026",
+      "titulo": "La Superintendencia Nacional de Aduanas y de Administraci�n Tributaria (SUNAT) convoca a las personas naturales y jur�dicas interesadas en participar en el proceso de selecci�n del administrador provisional del Club Sport Boys Association. ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "23/12/2026",
       "titulo": "Le informamos que, debido a las intensas lluvias y a las afectaciones ocasionadas por el fenómeno El Niño en la región Piura, los Centros de Servicios al Contribuyente de esta región no brindarán atención presencial hoy, miércoles 23 de diciembre. ... +",
@@ -167,15 +176,6 @@
     {
       "fecha": "09/11/2026",
       "titulo": "Principio de probidad y prohibici�n de obtener ventajas indebidas... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "04/11/2026",
-      "titulo": "El viernes 13/11/2026 a las 22:00 horas se actualizar� el certificado digital de los Servicios Web de la SUNAT , utilizado a trav�s de los siguientes dominios:... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
