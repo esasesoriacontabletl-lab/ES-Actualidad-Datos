@@ -1,7 +1,25 @@
 {
-  "ultima_actualizacion": "2026-12-30T18:17:02.165697-05:00",
+  "ultima_actualizacion": "2026-12-31T14:42:14.463165-05:00",
   "fuente": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
   "novedades": [
+    {
+      "fecha": "31/12/2026",
+      "titulo": "La SUNAT pone a su disposición tres guías de referencia con el propósito de brindar orientación sobre aspectos relevantes para el cumplimiento de las obligaciones tributarias:... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
+    {
+      "fecha": "30/12/2026",
+      "titulo": "Le informamos que desde las 02:00 hasta 13:00 horas del viernes 01 de enero de 2027, se realizarán trabajos de mantenimiento en la plataforma informática de la SUNAT, debido a ello no estarán disponibles los siguientes servicios: - Insumos Químicos . ... +",
+      "fuente": "SUNAT",
+      "categoria": "Tributario",
+      "tipo": "Comunicado",
+      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
+      "estado_verificacion": "Pendiente de revisión"
+    },
     {
       "fecha": "24/12/2026",
       "titulo": "La Superintendencia Nacional de Aduanas y de Administraci�n Tributaria (SUNAT) convoca a las personas naturales y jur�dicas interesadas en participar en el proceso de selecci�n del administrador provisional del Club Sport Boys Association. ... +",
@@ -158,24 +176,6 @@
     {
       "fecha": "16/11/2026",
       "titulo": "Le informamos que el martes 17 de noviembre, desde las 01:00 hrs. hasta las 07:00 hrs ., se realizar�n trabajos de mantenimiento, por este motivo, los siguientes servicios podrían presentar intermitencias: ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "14/11/2026",
-      "titulo": "Le informamos que el sábado 14 de noviembre, desde las 23:30 hrs. hasta las 02:00 hrs . del día domingo 15 de noviembre , se realizarán trabajos de mantenimiento, por este motivo, los siguientes servicios podrían presentar intermitencias: ... +",
-      "fuente": "SUNAT",
-      "categoria": "Tributario",
-      "tipo": "Comunicado",
-      "url": "https://www.sunat.gob.pe/mensajes/mensajes-SUNAT.html",
-      "estado_verificacion": "Pendiente de revisión"
-    },
-    {
-      "fecha": "09/11/2026",
-      "titulo": "Principio de probidad y prohibici�n de obtener ventajas indebidas... +",
       "fuente": "SUNAT",
       "categoria": "Tributario",
       "tipo": "Comunicado",
